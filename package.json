@@ -1,0 +1,11 @@
+{
+  "name": "node-blessed-hello-world-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "blessed": "^0.5.12"
+  }
+}
